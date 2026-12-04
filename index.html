@@ -1,0 +1,1515 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soul &amp; Shine Unisex Salon — Wakad's Premier Nail Art Studio &amp; Unisex Salon</title>
+  <meta name="description" content="Soul & Shine Unisex Salon in Wakad, Pune. Bespoke Nail Art Studio, Unisex Hair & Grooming, Radiance Skin Rituals, Bridal Makeup & Lashes. Rated 4.7★ (237+ Verified Reviews). Open daily till 11 PM." />
+
+  <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via Official Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: {
+              canvas: '#F7F4EE',
+              ivory: '#FCFBF8',
+              parchment: '#EFEAE0',
+              stone: '#DBD4C8',
+              shadow: '#E5DEC9',
+            },
+            ink: {
+              espresso: '#1E1B18',
+              graphite: '#5F5951',
+              muted: '#8A8277',
+            },
+            accent: {
+              gold: '#A9823E',
+              goldLight: '#C8A565',
+              rose: '#A46452',
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          boxShadow: {
+            'paper': '4px 4px 0px #E5DEC9',
+            'paper-sm': '2px 2px 0px #E5DEC9',
+            'paper-lg': '8px 8px 0px #E5DEC9',
+            'paper-soft': '0 12px 32px -8px rgba(30, 27, 24, 0.08), 0 2px 6px rgba(30, 27, 24, 0.04)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Base Paper Canvas & Typography */
+    body {
+      background-color: #F7F4EE;
+      color: #1E1B18;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Tactile 300gsm Cotton Paper Grain Overlay */
+    .paper-grain {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 9999;
+      opacity: 0.038;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    }
+
+    /* Dotted Leader for Salon Service Ledger */
+    .dotted-leader {
+      flex-grow: 1;
+      border-bottom: 1px dotted #C6BEB1;
+      margin: 0 0.75rem;
+      position: relative;
+      top: -5px;
+    }
+
+    /* Infinite Editorial Marquee */
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 34s linear infinite;
+    }
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Archival Paper Tape Accent */
+    .paper-tape {
+      background: rgba(239, 234, 224, 0.85);
+      border: 1px solid rgba(219, 212, 200, 0.9);
+      box-shadow: 0 1px 3px rgba(30, 27, 24, 0.06);
+      backdrop-filter: blur(2px);
+    }
+
+    /* Perforated Ticket Divider */
+    .ticket-perforation {
+      background-image: radial-gradient(circle at 0 50%, #F7F4EE 8px, transparent 8.5px),
+                        radial-gradient(circle at 100% 50%, #F7F4EE 8px, transparent 8.5px);
+      background-size: 100% 100%;
+      background-repeat: no-repeat;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F7F4EE;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #DBD4C8;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #A9823E;
+    }
+  </style>
+</head>
+<body class="selection:bg-accent-gold/20 selection:text-ink-espresso">
+
+  <!-- Tactile Paper Grain Overlay -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       1. TOP EDITORIAL UTILITY STRIP & STICKY HEADER
+  ====================================================================== -->
+  <div class="bg-ink-espresso text-paper-canvas text-[11px] sm:text-xs font-mono tracking-[0.14em] uppercase py-2.5 px-4 border-b border-paper-stone/20">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 text-center sm:text-left">
+      <p class="w-full sm:w-auto truncate">
+        Opp. Phoenix Mall of the Millennium, Wakad <span class="text-accent-goldLight mx-1.5">•</span> Open Daily 9:30 AM – 11:00 PM
+      </p>
+      <div class="hidden md:flex items-center gap-4">
+        <span class="flex items-center gap-1.5">
+          <span class="text-accent-goldLight">★</span> 4.7 (237 Verified Google Reviews)
+        </span>
+        <a href="tel:+918459559890" class="hover:text-accent-goldLight transition-colors underline underline-offset-4 decoration-accent-gold/60">
+          +91 84595 59890
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <header id="main-header" class="sticky top-0 z-40 bg-paper-canvas/95 backdrop-blur-md border-b border-paper-stone transition-shadow duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Wordmark & Monogram -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-full border border-ink-espresso/80 bg-paper-ivory flex items-center justify-center shadow-paper-sm group-hover:border-accent-gold transition-colors">
+            <!-- Fine SVG Botanical / Silhouette Monogram -->
+            <svg class="w-6 h-6 text-ink-espresso group-hover:text-accent-gold transition-colors" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M16 4C16 10.5 11.5 15 5 16C11.5 17 16 21.5 16 28C16 21.5 20.5 17 27 16C20.5 15 16 10.5 16 4Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+              <circle cx="16" cy="16" r="2.2" fill="#A9823E"/>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-serif text-2xl font-semibold tracking-tight leading-none text-ink-espresso">Soul &amp; Shine</span>
+            <span class="font-mono text-[9px] uppercase tracking-[0.22em] text-ink-graphite mt-1">Unisex Salon • Wakad</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-8 text-xs font-mono uppercase tracking-[0.18em] text-ink-graphite" aria-label="Main Navigation">
+          <a href="#services" class="hover:text-ink-espresso transition-colors py-1 border-b border-transparent hover:border-accent-gold">Services</a>
+          <a href="#nail-studio" class="hover:text-ink-espresso transition-colors py-1 border-b border-transparent hover:border-accent-gold">Nail Studio</a>
+          <a href="#lookbook" class="hover:text-ink-espresso transition-colors py-1 border-b border-transparent hover:border-accent-gold">Lookbook</a>
+          <a href="#reviews" class="hover:text-ink-espresso transition-colors py-1 border-b border-transparent hover:border-accent-gold">Reviews</a>
+          <a href="#visit" class="hover:text-ink-espresso transition-colors py-1 border-b border-transparent hover:border-accent-gold">Visit</a>
+        </nav>
+
+        <!-- Action Buttons -->
+        <div class="flex items-center gap-3">
+          <button
+            type="button"
+            onclick="openBookingModal()"
+            class="hidden sm:inline-flex items-center gap-2 bg-ink-espresso text-paper-ivory hover:bg-accent-gold transition-all duration-200 px-5 py-2.5 rounded-sm text-xs font-mono uppercase tracking-[0.16em] shadow-paper-sm active:translate-y-0.5 cursor-pointer"
+          >
+            <span>Book Appointment</span>
+            <span aria-hidden="true">→</span>
+          </button>
+
+          <!-- Mobile Hamburger -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            class="lg:hidden p-2.5 rounded-sm border border-paper-stone bg-paper-ivory text-ink-espresso hover:border-ink-espresso transition-colors"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-drawer" class="hidden lg:hidden border-t border-paper-stone bg-paper-ivory px-6 py-6 shadow-paper-soft">
+      <nav class="flex flex-col space-y-4 font-mono text-xs uppercase tracking-[0.18em] text-ink-espresso">
+        <a href="#services" class="mobile-nav-link py-2 border-b border-paper-stone/60">01. Services Ledger</a>
+        <a href="#nail-studio" class="mobile-nav-link py-2 border-b border-paper-stone/60">02. Nail Art Studio</a>
+        <a href="#lookbook" class="mobile-nav-link py-2 border-b border-paper-stone/60">03. Archival Lookbook</a>
+        <a href="#reviews" class="mobile-nav-link py-2 border-b border-paper-stone/60">04. Guestbook Reviews</a>
+        <a href="#visit" class="mobile-nav-link py-2 border-b border-paper-stone/60">05. Visit &amp; Directions</a>
+        <div class="pt-3 flex flex-col gap-3">
+          <button
+            type="button"
+            onclick="closeMobileMenu(); openBookingModal();"
+            class="w-full bg-ink-espresso text-paper-ivory py-3.5 rounded-sm text-center font-mono text-xs uppercase tracking-[0.18em] shadow-paper-sm"
+          >
+            Reserve a Chair →
+          </button>
+          <a href="tel:+918459559890" class="w-full border border-paper-stone bg-paper-canvas text-ink-espresso py-3 rounded-sm text-center font-mono text-xs uppercase tracking-[0.16em]">
+            Call +91 84595 59890
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       2. HERO SECTION (EDITORIAL MAGAZINE COVER LAYOUT)
+  ====================================================================== -->
+  <section class="relative pt-10 pb-16 lg:pt-16 lg:pb-24 overflow-hidden">
+    <!-- Subtle Editorial Corner Registration Marks -->
+    <div class="hidden xl:block absolute top-6 left-8 font-mono text-xs text-paper-stone select-none" aria-hidden="true">+</div>
+    <div class="hidden xl:block absolute top-6 right-8 font-mono text-xs text-paper-stone select-none" aria-hidden="true">+</div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Left Column: Editorial Copy -->
+        <div class="lg:col-span-6 space-y-7 reveal">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-sm border border-paper-stone bg-paper-ivory shadow-paper-sm">
+            <span class="w-2 h-2 rounded-full bg-accent-gold"></span>
+            <span class="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.2em] text-ink-graphite">
+              No. 71 Western High Street • Wakad, Pune
+            </span>
+          </div>
+
+          <h1 class="font-serif text-5xl sm:text-6xl lg:text-[4.25rem] font-medium leading-[1.04] tracking-tight text-ink-espresso">
+            Where Craft Meets <span class="italic font-normal text-accent-gold">Quiet Radiance.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-ink-graphite leading-relaxed max-w-xl font-light">
+            Wakad's premier Nail Art Studio &amp; Unisex Salon. Step into a calm, detail-obsessed atelier for bespoke gel nail artistry, precision unisex hair &amp; grooming, radiance skin rituals, bridal makeup, and featherlight lashes.
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <button
+              type="button"
+              onclick="openBookingModal()"
+              class="inline-flex items-center justify-center gap-2.5 bg-ink-espresso text-paper-ivory hover:bg-accent-gold transition-all duration-200 px-7 py-4 rounded-sm font-mono text-xs uppercase tracking-[0.18em] shadow-paper active:translate-y-0.5 cursor-pointer"
+            >
+              <span>Reserve a Chair</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            <a
+              href="#services"
+              class="inline-flex items-center justify-center gap-2 border border-ink-espresso/30 bg-paper-ivory hover:border-ink-espresso hover:bg-paper-parchment/60 text-ink-espresso transition-all duration-200 px-7 py-4 rounded-sm font-mono text-xs uppercase tracking-[0.18em]"
+            >
+              <span>Explore Service Menu</span>
+            </a>
+          </div>
+
+          <!-- Fine-lined Editorial Stats Row -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-paper-stone">
+            <div>
+              <p class="font-serif text-2xl sm:text-3xl font-semibold text-ink-espresso">4.7<span class="text-accent-gold text-xl ml-0.5">★</span></p>
+              <p class="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-graphite mt-1">237+ Google Reviews</p>
+            </div>
+            <div class="border-l border-paper-stone pl-4">
+              <p class="font-serif text-2xl sm:text-3xl font-semibold text-ink-espresso">05</p>
+              <p class="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-graphite mt-1">Craft Studios</p>
+            </div>
+            <div class="border-l border-paper-stone pl-4">
+              <p class="font-serif text-2xl sm:text-3xl font-semibold text-ink-espresso">11 PM</p>
+              <p class="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-graphite mt-1">Open Every Day</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Layered Archival Mounted Prints -->
+        <div class="lg:col-span-6 relative reveal">
+          <div class="relative max-w-lg mx-auto lg:ml-auto">
+            <!-- Background Paper Sheet Accent -->
+            <div class="absolute -inset-3 bg-paper-parchment border border-paper-stone rounded-sm -rotate-1" aria-hidden="true"></div>
+
+            <!-- Main Archival Mounted Print -->
+            <div class="relative bg-paper-ivory p-3.5 sm:p-4 border border-paper-stone shadow-paper-lg rounded-sm">
+              <!-- Subtle Paper Tape at Top -->
+              <div class="paper-tape w-24 h-6 absolute -top-3 left-1/2 -translate-x-1/2 -rotate-2 z-10" aria-hidden="true"></div>
+
+              <div class="aspect-[4/5] overflow-hidden bg-paper-parchment relative">
+                <img
+                  src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=85"
+                  alt="Bespoke Gel Nail Art at Soul & Shine Unisex Salon Wakad"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                  onerror="this.src='https://placehold.co/800x1000/EFEAE0/1E1B18?text=Soul+%26+Shine+Nail+Atelier'"
+                />
+              </div>
+              <div class="pt-3.5 pb-1 flex items-center justify-between text-[11px] font-mono text-ink-graphite uppercase tracking-[0.15em]">
+                <span>FIG. 01 — BESPOKE NAIL ATELIER</span>
+                <span class="text-accent-gold">WAKAD, PUNE</span>
+              </div>
+            </div>
+
+            <!-- Secondary Overlapping Polaroid Print -->
+            <div class="hidden sm:block absolute -bottom-8 -left-10 w-48 bg-paper-ivory p-2.5 border border-paper-stone shadow-paper rounded-sm -rotate-3 hover:rotate-0 transition-transform duration-300 z-20">
+              <div class="aspect-square overflow-hidden bg-paper-parchment">
+                <img
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=500&q=80"
+                  alt="Precision Unisex Hair Styling Studio"
+                  class="w-full h-full object-cover"
+                  onerror="this.src='https://placehold.co/400x400/EFEAE0/1E1B18?text=Hair+Studio'"
+                />
+              </div>
+              <p class="font-mono text-[9px] uppercase tracking-[0.16em] text-ink-graphite mt-2 text-center">
+                Hair &amp; Grooming
+              </p>
+            </div>
+
+            <!-- Floating Tactile Paper "Verified Studio Seal" Badge -->
+            <div class="absolute -top-5 -right-3 sm:-right-6 z-20 w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-paper-ivory border border-accent-gold shadow-paper flex flex-col items-center justify-center text-center p-2 rotate-6">
+              <div class="w-full h-full rounded-full border border-dashed border-accent-gold/70 flex flex-col items-center justify-center">
+                <span class="font-mono text-[8px] uppercase tracking-[0.18em] text-ink-graphite">EST. WAKAD</span>
+                <span class="font-serif text-xl sm:text-2xl font-semibold text-ink-espresso leading-none my-0.5">4.7★</span>
+                <span class="font-mono text-[8px] uppercase tracking-[0.16em] text-accent-gold font-medium">VERIFIED</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       3. HORIZONTAL TICKER / PAPER MARQUEE STRIP
+  ====================================================================== -->
+  <div class="border-y border-paper-stone bg-paper-parchment/70 py-3.5 overflow-hidden select-none" aria-label="Signature Salon Disciplines">
+    <div class="marquee-track font-mono text-xs uppercase tracking-[0.24em] text-ink-espresso">
+      <div class="flex items-center gap-8 pr-8">
+        <span>Bespoke Nail Art</span><span class="text-accent-gold">✦</span>
+        <span>Unisex Hair &amp; Grooming</span><span class="text-accent-gold">✦</span>
+        <span>Radiance Skin Rituals</span><span class="text-accent-gold">✦</span>
+        <span>Bridal &amp; Party Makeup</span><span class="text-accent-gold">✦</span>
+        <span>Lash Extensions &amp; Brows</span><span class="text-accent-gold">✦</span>
+      </div>
+      <div class="flex items-center gap-8 pr-8" aria-hidden="true">
+        <span>Bespoke Nail Art</span><span class="text-accent-gold">✦</span>
+        <span>Unisex Hair &amp; Grooming</span><span class="text-accent-gold">✦</span>
+        <span>Radiance Skin Rituals</span><span class="text-accent-gold">✦</span>
+        <span>Bridal &amp; Party Makeup</span><span class="text-accent-gold">✦</span>
+        <span>Lash Extensions &amp; Brows</span><span class="text-accent-gold">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       4. INTERACTIVE SERVICE MENU ("THE ATELIER LEDGER")
+  ====================================================================== -->
+  <section id="services" class="py-20 lg:py-28">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+        <div>
+          <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent-gold block mb-2">
+            01 / The Atelier Ledger
+          </span>
+          <h2 class="font-serif text-4xl sm:text-5xl font-medium text-ink-espresso">
+            Curated Service Menu
+          </h2>
+        </div>
+        <p class="text-sm text-ink-graphite max-w-md leading-relaxed">
+          Transparent Wakad studio pricing crafted around precision, hospital-grade hygiene, and globally trusted salon formulations. Select any service to pre-fill your appointment slip.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="flex flex-wrap gap-2 mb-8 reveal" role="tablist" aria-label="Service Categories">
+        <button type="button" data-category="all" class="service-tab active px-4 py-2 rounded-sm font-mono text-xs uppercase tracking-[0.15em] border border-ink-espresso bg-ink-espresso text-paper-ivory transition-all cursor-pointer">
+          All Services
+        </button>
+        <button type="button" data-category="nail" class="service-tab px-4 py-2 rounded-sm font-mono text-xs uppercase tracking-[0.15em] border border-paper-stone bg-paper-ivory text-ink-graphite hover:border-ink-espresso hover:text-ink-espresso transition-all cursor-pointer">
+          Nail Studio ★
+        </button>
+        <button type="button" data-category="hair" class="service-tab px-4 py-2 rounded-sm font-mono text-xs uppercase tracking-[0.15em] border border-paper-stone bg-paper-ivory text-ink-graphite hover:border-ink-espresso hover:text-ink-espresso transition-all cursor-pointer">
+          Hair &amp; Grooming
+        </button>
+        <button type="button" data-category="skin" class="service-tab px-4 py-2 rounded-sm font-mono text-xs uppercase tracking-[0.15em] border border-paper-stone bg-paper-ivory text-ink-graphite hover:border-ink-espresso hover:text-ink-espresso transition-all cursor-pointer">
+          Skin &amp; Facials
+        </button>
+        <button type="button" data-category="makeup" class="service-tab px-4 py-2 rounded-sm font-mono text-xs uppercase tracking-[0.15em] border border-paper-stone bg-paper-ivory text-ink-graphite hover:border-ink-espresso hover:text-ink-espresso transition-all cursor-pointer">
+          Makeup
+        </button>
+        <button type="button" data-category="lashes" class="service-tab px-4 py-2 rounded-sm font-mono text-xs uppercase tracking-[0.15em] border border-paper-stone bg-paper-ivory text-ink-graphite hover:border-ink-espresso hover:text-ink-espresso transition-all cursor-pointer">
+          Lashes
+        </button>
+      </div>
+
+      <!-- Printed Cream Paper Menu Sheet -->
+      <div class="bg-paper-ivory border border-paper-stone shadow-paper-lg rounded-sm p-6 sm:p-10 lg:p-12 relative reveal">
+        <!-- Registration Corner Ticks -->
+        <span class="absolute top-3 left-3.5 font-mono text-[10px] text-paper-stone select-none" aria-hidden="true">+</span>
+        <span class="absolute top-3 right-3.5 font-mono text-[10px] text-paper-stone select-none" aria-hidden="true">+</span>
+        <span class="absolute bottom-3 left-3.5 font-mono text-[10px] text-paper-stone select-none" aria-hidden="true">+</span>
+        <span class="absolute bottom-3 right-3.5 font-mono text-[10px] text-paper-stone select-none" aria-hidden="true">+</span>
+
+        <div class="flex items-center justify-between pb-5 mb-8 border-b border-paper-stone">
+          <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-ink-graphite">SOUL &amp; SHINE • EDITION 2026</span>
+          <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-accent-gold">PRICES IN INR (₹)</span>
+        </div>
+
+        <!-- Dynamically Populated Service Ledger -->
+        <div id="service-ledger-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-x-12 gap-y-7">
+          <!-- Injected via JS -->
+        </div>
+
+        <div class="mt-10 pt-6 border-t border-paper-stone flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-ink-graphite">
+          <p class="font-mono uppercase tracking-[0.12em]">
+            * Custom bridal packages &amp; group nail art bookings available on consultation.
+          </p>
+          <button
+            type="button"
+            onclick="openBookingModal()"
+            class="font-mono uppercase tracking-[0.16em] text-ink-espresso underline underline-offset-4 decoration-accent-gold hover:text-accent-gold transition-colors cursor-pointer"
+          >
+            Request Custom Consultation →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. SIGNATURE NAIL ART STUDIO SPOTLIGHT & FILTERABLE LOOKBOOK
+  ====================================================================== -->
+  <section id="nail-studio" class="py-20 lg:py-24 bg-paper-parchment/55 border-y border-paper-stone">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Editorial Feature Spotlight -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-20 reveal">
+        <div class="lg:col-span-5 space-y-5">
+          <span class="inline-block font-mono text-[10px] uppercase tracking-[0.22em] px-3 py-1 bg-paper-ivory border border-accent-gold/50 text-accent-gold rounded-sm">
+            #1 Rated Nail Studio in Wakad
+          </span>
+          <h2 class="font-serif text-4xl sm:text-5xl font-medium leading-tight text-ink-espresso">
+            The Bespoke <span class="italic text-accent-rose">Nail Atelier</span>
+          </h2>
+          <p class="text-sm sm:text-base text-ink-graphite leading-relaxed">
+            Known across Pimpri-Chinchwad for architectural gel extensions, glazed chrome finishes, minimalist French ombré, and intricate hand-painted bridal art. Every set begins with precision cuticle care and finishes with zero-lift, salon-grade longevity.
+          </p>
+          <ul class="space-y-2.5 pt-2 text-sm text-ink-espresso">
+            <li class="flex items-center gap-3">
+              <span class="w-1.5 h-1.5 rounded-full bg-accent-gold"></span>
+              <span>Russian Dry Manicure &amp; Structured Builder Gel (BIAB)</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-1.5 h-1.5 rounded-full bg-accent-gold"></span>
+              <span>Custom 3D Floral, Cat-Eye, Chrome &amp; Bridal Nail Art</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-1.5 h-1.5 rounded-full bg-accent-gold"></span>
+              <span>Autoclave-Sterilized Tools &amp; Single-Use Files</span>
+            </li>
+          </ul>
+          <div class="pt-3">
+            <button
+              type="button"
+              onclick="openBookingModal('Nail Studio', 'Gel Nail Extensions & Custom Art')"
+              class="inline-flex items-center gap-2 bg-ink-espresso text-paper-ivory hover:bg-accent-gold transition-colors px-6 py-3.5 rounded-sm font-mono text-xs uppercase tracking-[0.18em] shadow-paper-sm cursor-pointer"
+            >
+              Book Nail Art Session →
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-2 gap-4 sm:gap-6">
+          <div class="bg-paper-ivory p-2.5 sm:p-3 border border-paper-stone shadow-paper rounded-sm">
+            <div class="aspect-[4/5] overflow-hidden bg-paper-parchment">
+              <img
+                src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=80"
+                alt="Minimalist French Ombre & Chrome Gel Nails"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                onerror="this.src='https://placehold.co/600x750/EFEAE0/1E1B18?text=French+Ombre+Nails'"
+              />
+            </div>
+            <p class="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-graphite mt-2.5">STUDIO. 01 — GLAZED OMBRÉ</p>
+          </div>
+          <div class="bg-paper-ivory p-2.5 sm:p-3 border border-paper-stone shadow-paper rounded-sm mt-6 sm:mt-10">
+            <div class="aspect-[4/5] overflow-hidden bg-paper-parchment">
+              <img
+                src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=700&q=80"
+                alt="Hand-painted Custom Nail Artistry"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                onerror="this.src='https://placehold.co/600x750/EFEAE0/1E1B18?text=Custom+Nail+Art'"
+              />
+            </div>
+            <p class="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-graphite mt-2.5">STUDIO. 02 — ARCHITECTURAL GEL</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filterable Archival Lookbook -->
+      <div id="lookbook" class="pt-12 border-t border-paper-stone reveal">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent-gold block mb-2">
+              02 / Archival Lookbook
+            </span>
+            <h2 class="font-serif text-4xl font-medium text-ink-espresso">
+              Selected Studio Works
+            </h2>
+          </div>
+
+          <!-- Lookbook Filter Buttons -->
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Lookbook Categories">
+            <button type="button" data-gallery="all" class="gallery-tab active px-3.5 py-2 rounded-sm font-mono text-[11px] uppercase tracking-[0.15em] border border-ink-espresso bg-ink-espresso text-paper-ivory transition-all cursor-pointer">
+              All
+            </button>
+            <button type="button" data-gallery="nails" class="gallery-tab px-3.5 py-2 rounded-sm font-mono text-[11px] uppercase tracking-[0.15em] border border-paper-stone bg-paper-ivory text-ink-graphite hover:border-ink-espresso transition-all cursor-pointer">
+              Gel Art
+            </button>
+            <button type="button" data-gallery="hair" class="gallery-tab px-3.5 py-2 rounded-sm font-mono text-[11px] uppercase tracking-[0.15em] border border-paper-stone bg-paper-ivory text-ink-graphite hover:border-ink-espresso transition-all cursor-pointer">
+              Hair
+            </button>
+            <button type="button" data-gallery="bridal" class="gallery-tab px-3.5 py-2 rounded-sm font-mono text-[11px] uppercase tracking-[0.15em] border border-paper-stone bg-paper-ivory text-ink-graphite hover:border-ink-espresso transition-all cursor-pointer">
+              Bridal &amp; Lashes
+            </button>
+          </div>
+        </div>
+
+        <!-- Mounted Print Gallery Grid -->
+        <div id="lookbook-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Injected via JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       6. THE SOUL & SHINE STANDARD (4 EDITORIAL INDEX CARDS)
+  ====================================================================== -->
+  <section class="py-20 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent-gold block mb-2">
+          03 / Our Ethos
+        </span>
+        <h2 class="font-serif text-4xl sm:text-5xl font-medium text-ink-espresso">
+          The Soul &amp; Shine Standard
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+        <!-- Card 01 -->
+        <article class="bg-paper-ivory border border-paper-stone p-6 rounded-sm shadow-paper flex flex-col justify-between hover:-translate-y-1 transition-transform duration-300">
+          <div>
+            <div class="flex items-center justify-between border-b border-paper-stone pb-3 mb-5">
+              <span class="font-mono text-xs text-accent-gold tracking-[0.2em]">INDEX 01</span>
+              <span class="font-mono text-[10px] text-ink-muted">STERILE</span>
+            </div>
+            <h3 class="font-serif text-2xl font-medium text-ink-espresso mb-2.5">Hospital-Grade Hygiene</h3>
+            <p class="text-sm text-ink-graphite leading-relaxed">
+              Every metal cuticle nipper, clipper, and comb is sanitized between guests with UV &amp; medical-grade sterilization protocols.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 02 -->
+        <article class="bg-paper-ivory border border-paper-stone p-6 rounded-sm shadow-paper flex flex-col justify-between hover:-translate-y-1 transition-transform duration-300">
+          <div>
+            <div class="flex items-center justify-between border-b border-paper-stone pb-3 mb-5">
+              <span class="font-mono text-xs text-accent-gold tracking-[0.2em]">INDEX 02</span>
+              <span class="font-mono text-[10px] text-ink-muted">CRAFT</span>
+            </div>
+            <h3 class="font-serif text-2xl font-medium text-ink-espresso mb-2.5">Master Nail &amp; Hair Artisans</h3>
+            <p class="text-sm text-ink-graphite leading-relaxed">
+              Dedicated specialists for nail architecture, precision unisex cuts, beard sculpting, and skin aesthetics—never rushed, always tailored.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 03 -->
+        <article class="bg-paper-ivory border border-paper-stone p-6 rounded-sm shadow-paper flex flex-col justify-between hover:-translate-y-1 transition-transform duration-300">
+          <div>
+            <div class="flex items-center justify-between border-b border-paper-stone pb-3 mb-5">
+              <span class="font-mono text-xs text-accent-gold tracking-[0.2em]">INDEX 03</span>
+              <span class="font-mono text-[10px] text-ink-muted">INCLUSIVE</span>
+            </div>
+            <h3 class="font-serif text-2xl font-medium text-ink-espresso mb-2.5">Unisex Comfort &amp; Access</h3>
+            <p class="text-sm text-ink-graphite leading-relaxed">
+              A warm, welcoming space for all genders with wheelchair-accessible seating, easy ground-level access, and convenient parking.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 04 -->
+        <article class="bg-paper-ivory border border-paper-stone p-6 rounded-sm shadow-paper flex flex-col justify-between hover:-translate-y-1 transition-transform duration-300">
+          <div>
+            <div class="flex items-center justify-between border-b border-paper-stone pb-3 mb-5">
+              <span class="font-mono text-xs text-accent-gold tracking-[0.2em]">INDEX 04</span>
+              <span class="font-mono text-[10px] text-ink-muted">LATE HOURS</span>
+            </div>
+            <h3 class="font-serif text-2xl font-medium text-ink-espresso mb-2.5">Open Daily Till 11 PM</h3>
+            <p class="text-sm text-ink-graphite leading-relaxed">
+              Designed for Wakad &amp; Hinjewadi professionals—unwind with a late-evening nail set, haircut, or facial right opposite Phoenix Mall.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       7. VERIFIED CLIENT REVIEWS ("GUESTBOOK NOTES")
+  ====================================================================== -->
+  <section id="reviews" class="py-20 lg:py-24 bg-paper-parchment/55 border-y border-paper-stone">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-14 reveal">
+        <div>
+          <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent-gold block mb-2">
+            04 / Guestbook Notes
+          </span>
+          <h2 class="font-serif text-4xl sm:text-5xl font-medium text-ink-espresso">
+            Words From Our Guests
+          </h2>
+        </div>
+
+        <!-- 4.7★ Google Verified Summary Card -->
+        <div class="inline-flex items-center gap-5 bg-paper-ivory border border-paper-stone px-6 py-4 rounded-sm shadow-paper-sm">
+          <div>
+            <div class="flex items-center gap-1 text-accent-gold text-lg leading-none">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <p class="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-graphite mt-1.5">
+              Google Verified Studio
+            </p>
+          </div>
+          <div class="border-l border-paper-stone pl-5">
+            <p class="font-serif text-3xl font-semibold text-ink-espresso leading-none">4.7 <span class="text-base font-normal text-ink-graphite">/ 5.0</span></p>
+            <p class="font-mono text-[10px] uppercase tracking-[0.14em] text-ink-graphite mt-1">237+ Reviews</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stationery Note Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+        <!-- Review 1 -->
+        <figure class="bg-paper-ivory border border-paper-stone p-6 rounded-sm shadow-paper flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-accent-gold text-xs mb-4">
+              <span>★★★★★</span>
+              <span class="font-mono text-[10px] text-ink-muted uppercase">Nail &amp; Hair</span>
+            </div>
+            <blockquote class="font-serif text-lg italic leading-relaxed text-ink-espresso">
+              "Hands down the best nail art studio in Wakad! Their attention to hygiene and precision on my gel extensions and haircut was unmatched. Everything lasted over 4 weeks without a single chip."
+            </blockquote>
+          </div>
+          <figcaption class="mt-6 pt-4 border-t border-paper-stone/80 flex items-center justify-between">
+            <span class="font-mono text-xs uppercase tracking-[0.12em] text-ink-espresso font-medium">Mayuri P.</span>
+            <span class="font-mono text-[10px] text-ink-muted">Verified Guest</span>
+          </figcaption>
+        </figure>
+
+        <!-- Review 2 -->
+        <figure class="bg-paper-ivory border border-paper-stone p-6 rounded-sm shadow-paper flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-accent-gold text-xs mb-4">
+              <span>★★★★★</span>
+              <span class="font-mono text-[10px] text-ink-muted uppercase">Grooming</span>
+            </div>
+            <blockquote class="font-serif text-lg italic leading-relaxed text-ink-espresso">
+              "Finally found a unisex salon in Wakad that takes men's haircuts and beard sculpting seriously. Super clean studio, polite stylists, and being open till 11 PM after office hours is a lifesaver."
+            </blockquote>
+          </div>
+          <figcaption class="mt-6 pt-4 border-t border-paper-stone/80 flex items-center justify-between">
+            <span class="font-mono text-xs uppercase tracking-[0.12em] text-ink-espresso font-medium">Kamlesh J.</span>
+            <span class="font-mono text-[10px] text-ink-muted">Verified Guest</span>
+          </figcaption>
+        </figure>
+
+        <!-- Review 3 -->
+        <figure class="bg-paper-ivory border border-paper-stone p-6 rounded-sm shadow-paper flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-accent-gold text-xs mb-4">
+              <span>★★★★★</span>
+              <span class="font-mono text-[10px] text-ink-muted uppercase">Haircut</span>
+            </div>
+            <blockquote class="font-serif text-lg italic leading-relaxed text-ink-espresso">
+              "Sharp grooming, calm ambiance, and genuinely welcoming staff. They listen carefully before touching the scissors. Right opposite Phoenix Mall so parking is effortless too."
+            </blockquote>
+          </div>
+          <figcaption class="mt-6 pt-4 border-t border-paper-stone/80 flex items-center justify-between">
+            <span class="font-mono text-xs uppercase tracking-[0.12em] text-ink-espresso font-medium">Madan C.</span>
+            <span class="font-mono text-[10px] text-ink-muted">Verified Guest</span>
+          </figcaption>
+        </figure>
+
+        <!-- Review 4 -->
+        <figure class="bg-paper-ivory border border-paper-stone p-6 rounded-sm shadow-paper flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-accent-gold text-xs mb-4">
+              <span>★★★★★</span>
+              <span class="font-mono text-[10px] text-ink-muted uppercase">Bridal &amp; Lashes</span>
+            </div>
+            <blockquote class="font-serif text-lg italic leading-relaxed text-ink-espresso">
+              "Booked my engagement HD makeup, lash extensions, and French ombré nails here. The finish looked so natural and skin-like in photos. Soul &amp; Shine truly lives up to its name."
+            </blockquote>
+          </div>
+          <figcaption class="mt-6 pt-4 border-t border-paper-stone/80 flex items-center justify-between">
+            <span class="font-mono text-xs uppercase tracking-[0.12em] text-ink-espresso font-medium">Snehal R.</span>
+            <span class="font-mono text-[10px] text-ink-muted">Verified Guest</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       8. VISIT & CONTACT SECTION + INTERACTIVE APPOINTMENT TICKET BUILDER
+  ====================================================================== -->
+  <section id="visit" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+        <!-- Left Column: Studio Directory Card -->
+        <div class="lg:col-span-5 space-y-6 reveal">
+          <div>
+            <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent-gold block mb-2">
+              05 / Studio Directory
+            </span>
+            <h2 class="font-serif text-4xl sm:text-5xl font-medium text-ink-espresso">
+              Visit Our Atelier
+            </h2>
+          </div>
+
+          <div class="bg-paper-ivory border border-paper-stone p-6 sm:p-8 rounded-sm shadow-paper space-y-6">
+            <!-- Address -->
+            <div>
+              <h3 class="font-mono text-[10px] uppercase tracking-[0.2em] text-accent-gold mb-2">Location</h3>
+              <p class="text-sm sm:text-base text-ink-espresso leading-relaxed font-medium">
+                Shop No. 71, Western Avenue Society, Western High Street
+              </p>
+              <p class="text-sm text-ink-graphite leading-relaxed mt-1">
+                Opp. Phoenix Mall of the Millennium, Shankar Kalat Nagar, Wakad, Pimpri-Chinchwad, Pune 411057
+              </p>
+            </div>
+
+            <!-- Hours Table -->
+            <div class="pt-5 border-t border-paper-stone">
+              <h3 class="font-mono text-[10px] uppercase tracking-[0.2em] text-accent-gold mb-3">Studio Hours</h3>
+              <div class="space-y-2 text-sm">
+                <div class="flex items-center justify-between">
+                  <span class="text-ink-graphite">Monday – Sunday</span>
+                  <span class="font-mono text-xs text-ink-espresso font-medium">9:30 AM – 11:00 PM</span>
+                </div>
+                <div class="flex items-center justify-between text-xs text-ink-muted">
+                  <span>Last Appointment Slot</span>
+                  <span class="font-mono">9:30 PM</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Direct Contact -->
+            <div class="pt-5 border-t border-paper-stone space-y-2.5">
+              <h3 class="font-mono text-[10px] uppercase tracking-[0.2em] text-accent-gold mb-2">Direct Concierge</h3>
+              <a href="tel:+918459559890" class="flex items-center justify-between text-sm text-ink-espresso hover:text-accent-gold transition-colors">
+                <span>Phone / WhatsApp</span>
+                <span class="font-mono font-medium underline underline-offset-4 decoration-paper-stone">+91 84595 59890</span>
+              </a>
+              <a href="mailto:info@soulandshinesalon.com" class="flex items-center justify-between text-sm text-ink-espresso hover:text-accent-gold transition-colors">
+                <span>Email</span>
+                <span class="font-mono text-xs">info@soulandshinesalon.com</span>
+              </a>
+            </div>
+
+            <!-- Accessibility & Directions -->
+            <div class="pt-5 border-t border-paper-stone space-y-4">
+              <p class="text-xs text-ink-graphite leading-relaxed">
+                <strong class="text-ink-espresso font-medium">Accessibility:</strong> Wheelchair-accessible seating, step-free entrance, and dedicated society &amp; high-street parking available.
+              </p>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Soul+and+Shine+Unisex+Salon+Shop+No+71+Western+Avenue+Wakad+Pune"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2 border border-ink-espresso bg-paper-canvas hover:bg-ink-espresso hover:text-paper-ivory text-ink-espresso transition-colors py-3 rounded-sm font-mono text-xs uppercase tracking-[0.16em]"
+              >
+                <span>Get Directions on Google Maps</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Inline Interactive "Studio Appointment Slip" -->
+        <div class="lg:col-span-7 reveal">
+          <div id="inline-booking-container" class="bg-paper-ivory border border-paper-stone p-6 sm:p-10 rounded-sm shadow-paper-lg relative">
+            <div class="flex items-center justify-between pb-4 mb-6 border-b border-paper-stone">
+              <div>
+                <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-accent-gold">RESERVATION SLIP</span>
+                <h3 class="font-serif text-3xl font-medium text-ink-espresso mt-0.5">Book Your Appointment</h3>
+              </div>
+              <span class="hidden sm:inline-block font-mono text-[10px] uppercase tracking-[0.16em] px-2.5 py-1 bg-paper-parchment border border-paper-stone text-ink-graphite rounded-sm">
+                INSTANT CONFIRMATION
+              </span>
+            </div>
+
+            <!-- Inline Booking Form -->
+            <form id="inline-booking-form" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="inline-category" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ink-graphite mb-1.5">Service Category</label>
+                  <select id="inline-category" class="w-full bg-paper-canvas border border-paper-stone rounded-sm px-3.5 py-2.5 text-sm text-ink-espresso focus:outline-none focus:border-accent-gold">
+                    <option value="Nail Studio">Nail Studio</option>
+                    <option value="Hair & Grooming">Hair &amp; Grooming</option>
+                    <option value="Skin & Facials">Skin &amp; Facials</option>
+                    <option value="Makeup">Makeup</option>
+                    <option value="Lashes">Lashes</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="inline-service" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ink-graphite mb-1.5">Specific Service</label>
+                  <select id="inline-service" class="w-full bg-paper-canvas border border-paper-stone rounded-sm px-3.5 py-2.5 text-sm text-ink-espresso focus:outline-none focus:border-accent-gold">
+                    <!-- Populated via JS -->
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="inline-stylist" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ink-graphite mb-1.5">Stylist Preference</label>
+                  <select id="inline-stylist" class="w-full bg-paper-canvas border border-paper-stone rounded-sm px-3.5 py-2.5 text-sm text-ink-espresso focus:outline-none focus:border-accent-gold">
+                    <option value="Any Master Artisan">Any Master Artisan</option>
+                    <option value="Female Specialist">Female Specialist</option>
+                    <option value="Male Specialist">Male Specialist</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="inline-date" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ink-graphite mb-1.5">Preferred Date</label>
+                  <input type="date" id="inline-date" required class="w-full bg-paper-canvas border border-paper-stone rounded-sm px-3.5 py-2.5 text-sm text-ink-espresso focus:outline-none focus:border-accent-gold" />
+                </div>
+              </div>
+
+              <!-- Interactive Time Slot Pills -->
+              <div>
+                <span class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ink-graphite mb-2">Select Time Slot</span>
+                <div id="inline-time-slots" class="grid grid-cols-3 sm:grid-cols-4 gap-2">
+                  <!-- Populated via JS -->
+                </div>
+                <input type="hidden" id="inline-selected-time" value="11:30 AM" />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+                <div>
+                  <label for="inline-name" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ink-graphite mb-1.5">Your Full Name *</label>
+                  <input type="text" id="inline-name" required placeholder="e.g. Aarav Deshmukh" class="w-full bg-paper-canvas border border-paper-stone rounded-sm px-3.5 py-2.5 text-sm text-ink-espresso placeholder:text-ink-muted focus:outline-none focus:border-accent-gold" />
+                </div>
+                <div>
+                  <label for="inline-phone" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ink-graphite mb-1.5">Phone Number *</label>
+                  <input type="tel" id="inline-phone" required placeholder="+91 98XXX XXXXX" class="w-full bg-paper-canvas border border-paper-stone rounded-sm px-3.5 py-2.5 text-sm text-ink-espresso placeholder:text-ink-muted focus:outline-none focus:border-accent-gold" />
+                </div>
+              </div>
+
+              <p id="inline-form-error" class="hidden text-xs font-mono text-accent-rose bg-accent-rose/10 border border-accent-rose/30 px-3 py-2 rounded-sm"></p>
+
+              <button
+                type="submit"
+                class="w-full bg-ink-espresso text-paper-ivory hover:bg-accent-gold transition-colors py-4 rounded-sm font-mono text-xs uppercase tracking-[0.2em] shadow-paper-sm cursor-pointer"
+              >
+                Issue Appointment Ticket →
+              </button>
+            </form>
+
+            <!-- Paper Appointment Ticket Confirmation (Hidden until submitted) -->
+            <div id="inline-ticket-view" class="hidden">
+              <!-- Populated via JS -->
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       9. REFINED EDITORIAL FOOTER
+  ====================================================================== -->
+  <footer class="bg-ink-espresso text-paper-canvas border-t border-paper-stone/20 pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-paper-canvas/15">
+        <!-- Brand -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full border border-accent-gold/70 flex items-center justify-center">
+              <svg class="w-5 h-5 text-accent-goldLight" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M16 4C16 10.5 11.5 15 5 16C11.5 17 16 21.5 16 28C16 21.5 20.5 17 27 16C20.5 15 16 10.5 16 4Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+                <circle cx="16" cy="16" r="2.2" fill="#C8A565"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-serif text-2xl font-medium leading-none">Soul &amp; Shine</p>
+              <p class="font-mono text-[9px] uppercase tracking-[0.22em] text-paper-stone/70 mt-1">Unisex Salon • Wakad</p>
+            </div>
+          </div>
+          <p class="text-xs text-paper-stone/75 leading-relaxed">
+            Wakad's premier Nail Art Studio &amp; Unisex Salon. Crafted for quiet luxury, hospital-grade hygiene, and timeless beauty.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-mono text-[10px] uppercase tracking-[0.22em] text-accent-goldLight mb-4">Navigation</h4>
+          <ul class="space-y-2.5 text-xs text-paper-stone/80">
+            <li><a href="#services" class="hover:text-paper-ivory transition-colors">The Atelier Ledger (Services)</a></li>
+            <li><a href="#nail-studio" class="hover:text-paper-ivory transition-colors">Bespoke Nail Art Studio</a></li>
+            <li><a href="#lookbook" class="hover:text-paper-ivory transition-colors">Archival Lookbook</a></li>
+            <li><a href="#reviews" class="hover:text-paper-ivory transition-colors">Guestbook Reviews</a></li>
+            <li><a href="#visit" class="hover:text-paper-ivory transition-colors">Visit &amp; Directions</a></li>
+          </ul>
+        </div>
+
+        <!-- 5 Pillars -->
+        <div>
+          <h4 class="font-mono text-[10px] uppercase tracking-[0.22em] text-accent-goldLight mb-4">Craft Studios</h4>
+          <ul class="space-y-2.5 text-xs text-paper-stone/80">
+            <li>Gel Extensions &amp; Bespoke Nail Art</li>
+            <li>Unisex Haircuts &amp; Beard Sculpting</li>
+            <li>Hydra Glow &amp; Skin Rituals</li>
+            <li>Bridal HD &amp; Airbrush Makeup</li>
+            <li>Classic &amp; Volume Lash Extensions</li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="font-mono text-[10px] uppercase tracking-[0.22em] text-accent-goldLight mb-4">Wakad Atelier</h4>
+          <p class="text-xs text-paper-stone/80 leading-relaxed mb-3">
+            Shop No. 71, Western Avenue Society, Opp. Phoenix Mall of the Millennium, Wakad, Pune 411057
+          </p>
+          <p class="font-mono text-xs text-paper-ivory mb-1">
+            <a href="tel:+918459559890" class="hover:text-accent-goldLight transition-colors">+91 84595 59890</a>
+          </p>
+          <p class="font-mono text-[11px] text-paper-stone/70">Open Daily • 9:30 AM – 11:00 PM</p>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-mono text-paper-stone/60 uppercase tracking-[0.14em]">
+        <p>© 2026 Soul &amp; Shine Unisex Salon, Wakad. All rights reserved.</p>
+        <p>4.7★ Verified • Pimpri-Chinchwad, Pune</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL 1: INTERACTIVE BOOKING MODAL ("STUDIO APPOINTMENT SLIP")
+  ====================================================================== -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink-espresso/60 backdrop-blur-sm p-4 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="modal-booking-title">
+    <div class="relative w-full max-w-xl bg-paper-ivory border border-paper-stone rounded-sm shadow-paper-lg p-6 sm:p-8 my-8">
+      <button
+        type="button"
+        onclick="closeBookingModal()"
+        aria-label="Close booking modal"
+        class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-sm border border-paper-stone bg-paper-canvas text-ink-espresso hover:border-ink-espresso transition-colors cursor-pointer"
+      >
+        ✕
+      </button>
+
+      <div class="pb-4 mb-5 border-b border-paper-stone pr-8">
+        <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-accent-gold">SOUL &amp; SHINE • WAKAD</span>
+        <h3 id="modal-booking-title" class="font-serif text-3xl font-medium text-ink-espresso mt-0.5">Studio Appointment Slip</h3>
+      </div>
+
+      <form id="modal-booking-form" class="space-y-4" novalidate>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="modal-category" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ink-graphite mb-1">Category</label>
+            <select id="modal-category" class="w-full bg-paper-canvas border border-paper-stone rounded-sm px-3 py-2 text-sm text-ink-espresso focus:outline-none focus:border-accent-gold">
+              <option value="Nail Studio">Nail Studio</option>
+              <option value="Hair & Grooming">Hair &amp; Grooming</option>
+              <option value="Skin & Facials">Skin &amp; Facials</option>
+              <option value="Makeup">Makeup</option>
+              <option value="Lashes">Lashes</option>
+            </select>
+          </div>
+          <div>
+            <label for="modal-service" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ink-graphite mb-1">Service</label>
+            <select id="modal-service" class="w-full bg-paper-canvas border border-paper-stone rounded-sm px-3 py-2 text-sm text-ink-espresso focus:outline-none focus:border-accent-gold"></select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="modal-stylist" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ink-graphite mb-1">Stylist</label>
+            <select id="modal-stylist" class="w-full bg-paper-canvas border border-paper-stone rounded-sm px-3 py-2 text-sm text-ink-espresso focus:outline-none focus:border-accent-gold">
+              <option value="Any Master Artisan">Any Master Artisan</option>
+              <option value="Female Specialist">Female Specialist</option>
+              <option value="Male Specialist">Male Specialist</option>
+            </select>
+          </div>
+          <div>
+            <label for="modal-date" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ink-graphite mb-1">Date</label>
+            <input type="date" id="modal-date" required class="w-full bg-paper-canvas border border-paper-stone rounded-sm px-3 py-2 text-sm text-ink-espresso focus:outline-none focus:border-accent-gold" />
+          </div>
+        </div>
+
+        <div>
+          <span class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ink-graphite mb-1.5">Time Slot</span>
+          <div id="modal-time-slots" class="grid grid-cols-3 sm:grid-cols-4 gap-2"></div>
+          <input type="hidden" id="modal-selected-time" value="11:30 AM" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="modal-name" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ink-graphite mb-1">Full Name *</label>
+            <input type="text" id="modal-name" required placeholder="Your Name" class="w-full bg-paper-canvas border border-paper-stone rounded-sm px-3 py-2 text-sm text-ink-espresso focus:outline-none focus:border-accent-gold" />
+          </div>
+          <div>
+            <label for="modal-phone" class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ink-graphite mb-1">Phone *</label>
+            <input type="tel" id="modal-phone" required placeholder="+91 98XXX XXXXX" class="w-full bg-paper-canvas border border-paper-stone rounded-sm px-3 py-2 text-sm text-ink-espresso focus:outline-none focus:border-accent-gold" />
+          </div>
+        </div>
+
+        <p id="modal-form-error" class="hidden text-xs font-mono text-accent-rose bg-accent-rose/10 border border-accent-rose/30 px-3 py-2 rounded-sm"></p>
+
+        <button type="submit" class="w-full bg-ink-espresso text-paper-ivory hover:bg-accent-gold transition-colors py-3.5 rounded-sm font-mono text-xs uppercase tracking-[0.2em] shadow-paper-sm cursor-pointer">
+          Confirm &amp; Generate Ticket →
+        </button>
+      </form>
+
+      <div id="modal-ticket-view" class="hidden"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 2: ARCHIVAL LOOKBOOK LIGHTBOX
+  ====================================================================== -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink-espresso/85 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-label="Lookbook Image Preview">
+    <div class="relative max-w-3xl w-full bg-paper-ivory p-3 sm:p-5 border border-paper-stone rounded-sm shadow-paper-lg">
+      <button
+        type="button"
+        onclick="closeLightbox()"
+        aria-label="Close lightbox"
+        class="absolute -top-3 -right-3 w-9 h-9 rounded-full bg-ink-espresso text-paper-ivory border border-paper-ivory flex items-center justify-center hover:bg-accent-gold transition-colors cursor-pointer"
+      >
+        ✕
+      </button>
+      <div class="bg-paper-parchment max-h-[72vh] overflow-hidden flex items-center justify-center">
+        <img id="lightbox-img" src="" alt="" class="max-h-[72vh] w-auto object-contain" />
+      </div>
+      <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <span id="lightbox-fig" class="font-mono text-[10px] uppercase tracking-[0.2em] text-accent-gold"></span>
+          <h4 id="lightbox-title" class="font-serif text-2xl text-ink-espresso"></h4>
+        </div>
+        <button
+          type="button"
+          id="lightbox-book-btn"
+          class="font-mono text-xs uppercase tracking-[0.16em] bg-ink-espresso text-paper-ivory hover:bg-accent-gold px-4 py-2.5 rounded-sm transition-colors cursor-pointer"
+        >
+          Book This Look →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       VANILLA JAVASCRIPT: DATA, LEDGER, LOOKBOOK, LIGHTBOX & TICKET BUILDER
+  ====================================================================== -->
+  <script>
+    /* -------------------------------------------------------------------
+       1. CURATED SALON DATA (WAKAD / PUNE REALISTIC MENU & LOOKBOOK)
+    ------------------------------------------------------------------- */
+    const SERVICES_DATA = [
+      // Nail Studio
+      { id: 1, category: 'nail', catLabel: 'Nail Studio', name: 'Gel Nail Extensions & Custom Art', duration: '75 min', price: '₹1,499', note: 'Sculpted tips with 2-finger custom art & high-gloss seal' },
+      { id: 2, category: 'nail', catLabel: 'Nail Studio', name: 'French Ombré & Chrome Tips', duration: '60 min', price: '₹1,699', note: 'Airbrushed baby-boomer fade or pearl glazed chrome finish' },
+      { id: 3, category: 'nail', catLabel: 'Nail Studio', name: 'Russian Dry Manicure + Gel Polish', duration: '50 min', price: '₹999', note: 'Precision e-file cuticle refinement & long-wear gel color' },
+      { id: 4, category: 'nail', catLabel: 'Nail Studio', name: 'Bridal Luxury 3D Nail Set', duration: '90 min', price: '₹2,499', note: 'Bespoke floral, gold-foil, or pearl-encrusted bridal artistry' },
+
+      // Hair & Grooming
+      { id: 5, category: 'hair', catLabel: 'Hair & Grooming', name: 'Precision Unisex Haircut & Styling', duration: '45 min', price: '₹599', note: 'Consultation, relaxing wash, tailored cut & blowout' },
+      { id: 6, category: 'hair', catLabel: 'Hair & Grooming', name: "Men's Executive Cut & Beard Sculpting", duration: '40 min', price: '₹449', note: 'Sharp fade or classic scissor cut with hot-towel beard line-up' },
+      { id: 7, category: 'hair', catLabel: 'Hair & Grooming', name: 'Balayage & Global Hair Color', duration: '120 min', price: '₹3,999', note: 'Ammonia-free dimensional color with bond-protecting gloss' },
+      { id: 8, category: 'hair', catLabel: 'Hair & Grooming', name: 'Keratin / Hair Botox Ritual', duration: '120 min', price: '₹4,499', note: 'Frizz-free mirror shine & deep protein restoration' },
+
+      // Skin & Facials
+      { id: 9, category: 'skin', catLabel: 'Skin & Facials', name: 'Hydra Glow Medi-Facial', duration: '60 min', price: '₹2,199', note: 'Deep pore vortex cleansing, hydration serum & LED calm' },
+      { id: 10, category: 'skin', catLabel: 'Skin & Facials', name: 'Radiance De-Tan & Glass Skin Ritual', duration: '50 min', price: '₹1,299', note: 'Botanical brightening pack & lymphatic facial massage' },
+
+      // Makeup
+      { id: 11, category: 'makeup', catLabel: 'Makeup', name: 'Party & Occasion HD Makeup', duration: '75 min', price: '₹3,499', note: 'Skin-like luminous base, soft glam eyes & hair styling' },
+      { id: 12, category: 'makeup', catLabel: 'Makeup', name: 'Bridal HD & Airbrush Makeup', duration: '150 min', price: '₹12,999', note: 'Waterproof bridal finish, saree/dupatta draping & lashes' },
+
+      // Lashes
+      { id: 13, category: 'lashes', catLabel: 'Lashes', name: 'Classic Silk Lash Extensions', duration: '75 min', price: '₹1,799', note: '1:1 featherlight natural length & curl enhancement' },
+      { id: 14, category: 'lashes', catLabel: 'Lashes', name: 'Russian Volume Lash Extensions', duration: '90 min', price: '₹2,499', note: 'Plush, wispy multi-dimensional volume tailored to eye shape' }
+    ];
+
+    const LOOKBOOK_DATA = [
+      { fig: 'FIG. 01', category: 'nails', catLabel: 'Nail Studio', service: 'French Ombré & Chrome Tips', title: 'Glazed Pearl & French Ombré', img: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=700&q=80' },
+      { fig: 'FIG. 02', category: 'nails', catLabel: 'Nail Studio', service: 'Gel Nail Extensions & Custom Art', title: 'Espresso & Gold-Foil Extensions', img: 'https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=80' },
+      { fig: 'FIG. 03', category: 'hair', catLabel: 'Hair & Grooming', service: 'Balayage & Global Hair Color', title: 'Warm Caramel Balayage & Waves', img: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=80' },
+      { fig: 'FIG. 04', category: 'hair', catLabel: 'Hair & Grooming', service: "Men's Executive Cut & Beard Sculpting", title: 'Precision Fade & Beard Sculpt', img: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=80' },
+      { fig: 'FIG. 05', category: 'bridal', catLabel: 'Makeup', service: 'Bridal HD & Airbrush Makeup', title: 'Luminous Bridal HD Finish', img: 'https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=700&q=80' },
+      { fig: 'FIG. 06', category: 'nails', catLabel: 'Nail Studio', service: 'Bridal Luxury 3D Nail Set', title: 'Minimalist Rose & Botanical Art', img: 'https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=700&q=80' },
+      { fig: 'FIG. 07', category: 'bridal', catLabel: 'Lashes', service: 'Russian Volume Lash Extensions', title: 'Featherlight Silk Lash Volume', img: 'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=80' },
+      { fig: 'FIG. 08', category: 'hair', catLabel: 'Hair & Grooming', service: 'Keratin / Hair Botox Ritual', title: 'Mirror-Gloss Hair Botox Finish', img: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=700&q=80' }
+    ];
+
+    const TIME_SLOTS = ['10:00 AM', '11:30 AM', '1:00 PM', '3:00 PM', '5:00 PM', '6:30 PM', '8:00 PM', '9:30 PM'];
+
+    /* -------------------------------------------------------------------
+       2. RENDER SERVICE LEDGER & FILTERING
+    ------------------------------------------------------------------- */
+    function renderServiceLedger(filter = 'all') {
+      const container = document.getElementById('service-ledger-grid');
+      if (!container) return;
+
+      const filtered = filter === 'all'
+        ? SERVICES_DATA
+        : SERVICES_DATA.filter(item => item.category === filter);
+
+      container.innerHTML = filtered.map(item => `
+        <div class="group flex flex-col justify-between pb-5 border-b border-paper-stone/60">
+          <div class="flex items-baseline justify-between">
+            <h3 class="font-serif text-xl sm:text-2xl font-medium text-ink-espresso group-hover:text-accent-gold transition-colors">
+              ${item.name}
+            </h3>
+            <span class="dotted-leader hidden sm:inline-block" aria-hidden="true"></span>
+            <span class="font-mono text-sm font-medium text-ink-espresso whitespace-nowrap ml-2">
+              ${item.price}
+            </span>
+          </div>
+          <div class="flex items-center justify-between gap-4 mt-2">
+            <p class="text-xs text-ink-graphite leading-relaxed">
+              <span class="font-mono text-[10px] uppercase tracking-wider text-accent-gold mr-1.5">${item.duration}</span>
+              ${item.note}
+            </p>
+            <button
+              type="button"
+              onclick="openBookingModal('${item.catLabel.replace(/'/g, "\\'")}', '${item.name.replace(/'/g, "\\'")}')"
+              class="shrink-0 font-mono text-[10px] uppercase tracking-[0.15em] px-2.5 py-1 rounded-sm border border-paper-stone bg-paper-canvas text-ink-espresso hover:bg-ink-espresso hover:text-paper-ivory hover:border-ink-espresso transition-colors cursor-pointer"
+            >
+              + Book
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.querySelectorAll('.service-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.service-tab').forEach(b => {
+          b.classList.remove('bg-ink-espresso', 'text-paper-ivory', 'border-ink-espresso');
+          b.classList.add('bg-paper-ivory', 'text-ink-graphite', 'border-paper-stone');
+        });
+        btn.classList.remove('bg-paper-ivory', 'text-ink-graphite', 'border-paper-stone');
+        btn.classList.add('bg-ink-espresso', 'text-paper-ivory', 'border-ink-espresso');
+        renderServiceLedger(btn.dataset.category);
+      });
+    });
+
+    /* -------------------------------------------------------------------
+       3. RENDER ARCHIVAL LOOKBOOK & LIGHTBOX
+    ------------------------------------------------------------------- */
+    function renderLookbook(filter = 'all') {
+      const grid = document.getElementById('lookbook-grid');
+      if (!grid) return;
+
+      const items = filter === 'all'
+        ? LOOKBOOK_DATA
+        : LOOKBOOK_DATA.filter(i => i.category === filter);
+
+      grid.innerHTML = items.map((item, idx) => `
+        <figure
+          onclick="openLightbox(${LOOKBOOK_DATA.indexOf(item)})"
+          class="group bg-paper-ivory p-2.5 border border-paper-stone rounded-sm shadow-paper hover:-translate-y-1 transition-all duration-300 cursor-pointer"
+        >
+          <div class="aspect-[4/5] overflow-hidden bg-paper-parchment relative">
+            <img
+              src="${item.img}"
+              alt="${item.title}"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              onerror="this.src='https://placehold.co/600x750/EFEAE0/1E1B18?text=${encodeURIComponent(item.title)}'"
+            />
+            <div class="absolute inset-0 bg-ink-espresso/0 group-hover:bg-ink-espresso/15 transition-colors flex items-center justify-center">
+              <span class="opacity-0 group-hover:opacity-100 transition-opacity font-mono text-[10px] uppercase tracking-[0.18em] bg-paper-ivory/95 text-ink-espresso px-3 py-1.5 rounded-sm shadow-paper-sm">
+                Inspect Print
+              </span>
+            </div>
+          </div>
+          <figcaption class="pt-3 pb-1 flex items-center justify-between">
+            <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-accent-gold">${item.fig}</span>
+            <span class="font-serif text-sm text-ink-espresso truncate ml-2">${item.title}</span>
+          </figcaption>
+        </figure>
+      `).join('');
+    }
+
+    document.querySelectorAll('.gallery-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.gallery-tab').forEach(b => {
+          b.classList.remove('bg-ink-espresso', 'text-paper-ivory', 'border-ink-espresso');
+          b.classList.add('bg-paper-ivory', 'text-ink-graphite', 'border-paper-stone');
+        });
+        btn.classList.remove('bg-paper-ivory', 'text-ink-graphite', 'border-paper-stone');
+        btn.classList.add('bg-ink-espresso', 'text-paper-ivory', 'border-ink-espresso');
+        renderLookbook(btn.dataset.gallery);
+      });
+    });
+
+    function openLightbox(index) {
+      const item = LOOKBOOK_DATA[index];
+      if (!item) return;
+      const modal = document.getElementById('lightbox-modal');
+      document.getElementById('lightbox-img').src = item.img;
+      document.getElementById('lightbox-img').alt = item.title;
+      document.getElementById('lightbox-fig').textContent = `${item.fig} • ${item.catLabel}`;
+      document.getElementById('lightbox-title').textContent = item.title;
+
+      const bookBtn = document.getElementById('lightbox-book-btn');
+      bookBtn.onclick = () => {
+        closeLightbox();
+        openBookingModal(item.catLabel, item.service);
+      };
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      const modal = document.getElementById('lightbox-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    /* -------------------------------------------------------------------
+       4. APPOINTMENT SLIP & PAPER TICKET BUILDER (INLINE + MODAL)
+    ------------------------------------------------------------------- */
+    function populateServiceDropdown(categorySelectId, serviceSelectId, preselectService = null) {
+      const catVal = document.getElementById(categorySelectId).value;
+      const serviceSelect = document.getElementById(serviceSelectId);
+      const matching = SERVICES_DATA.filter(s => s.catLabel === catVal);
+
+      serviceSelect.innerHTML = matching.map(s =>
+        `<option value="${s.name}">${s.name} (${s.price})</option>`
+      ).join('');
+
+      if (preselectService) {
+        const exists = matching.some(s => s.name === preselectService);
+        if (exists) serviceSelect.value = preselectService;
+      }
+    }
+
+    function renderTimeSlots(containerId, hiddenInputId) {
+      const container = document.getElementById(containerId);
+      const hiddenInput = document.getElementById(hiddenInputId);
+      if (!container) return;
+
+      container.innerHTML = TIME_SLOTS.map((slot, idx) => {
+        const isDefault = slot === hiddenInput.value;
+        return `
+          <button
+            type="button"
+            data-slot="${slot}"
+            class="time-pill py-2 px-2 rounded-sm font-mono text-[11px] border transition-all cursor-pointer ${
+              isDefault
+                ? 'bg-ink-espresso text-paper-ivory border-ink-espresso'
+                : 'bg-paper-canvas text-ink-espresso border-paper-stone hover:border-accent-gold'
+            }"
+          >
+            ${slot}
+          </button>
+        `;
+      }).join('');
+
+      container.querySelectorAll('.time-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          hiddenInput.value = btn.dataset.slot;
+          container.querySelectorAll('.time-pill').forEach(b => {
+            b.classList.remove('bg-ink-espresso', 'text-paper-ivory', 'border-ink-espresso');
+            b.classList.add('bg-paper-canvas', 'text-ink-espresso', 'border-paper-stone');
+          });
+          btn.classList.remove('bg-paper-canvas', 'text-ink-espresso', 'border-paper-stone');
+          btn.classList.add('bg-ink-espresso', 'text-paper-ivory', 'border-ink-espresso');
+        });
+      });
+    }
+
+    function setupBookingForm(prefix) {
+      const form = document.getElementById(`${prefix}-booking-form`);
+      const catSelect = document.getElementById(`${prefix}-category`);
+      const dateInput = document.getElementById(`${prefix}-date`);
+      const errorBox = document.getElementById(`${prefix}-form-error`);
+      const ticketView = document.getElementById(`${prefix}-ticket-view`);
+
+      // Set min date to today
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.min = today;
+      dateInput.value = today;
+
+      populateServiceDropdown(`${prefix}-category`, `${prefix}-service`);
+      renderTimeSlots(`${prefix}-time-slots`, `${prefix}-selected-time`);
+
+      catSelect.addEventListener('change', () => {
+        populateServiceDropdown(`${prefix}-category`, `${prefix}-service`);
+      });
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById(`${prefix}-name`).value.trim();
+        const phone = document.getElementById(`${prefix}-phone`).value.trim();
+        const date = dateInput.value;
+        const time = document.getElementById(`${prefix}-selected-time`).value;
+        const category = catSelect.value;
+        const service = document.getElementById(`${prefix}-service`).value;
+        const stylist = document.getElementById(`${prefix}-stylist`).value;
+
+        if (!name || phone.length < 8 || !date) {
+          errorBox.textContent = 'Please enter your full name, a valid phone number, and preferred date.';
+          errorBox.classList.remove('hidden');
+          return;
+        }
+        errorBox.classList.add('hidden');
+
+        // Generate unique archival booking reference
+        const refCode = `SS-WKD-${Math.floor(1000 + Math.random() * 9000)}`;
+        const formattedDate = new Date(date + 'T00:00:00').toLocaleDateString('en-IN', {
+          weekday: 'short', day: 'numeric', month: 'short', year: 'numeric'
+        });
+
+        const waMessage = encodeURIComponent(
+          `Hello Soul & Shine Wakad! I'd like to confirm my appointment:\nRef: ${refCode}\nName: ${name}\nService: ${service} (${category})\nDate: ${formattedDate} at ${time}\nStylist: ${stylist}`
+        );
+
+        ticketView.innerHTML = `
+          <div class="bg-paper-canvas border border-paper-stone rounded-sm p-6 relative">
+            <div class="flex items-center justify-between pb-4 border-b border-dashed border-paper-stone">
+              <div>
+                <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-accent-gold">CONFIRMED APPOINTMENT TICKET</span>
+                <h4 class="font-serif text-2xl text-ink-espresso mt-0.5">${refCode}</h4>
+              </div>
+              <span class="w-10 h-10 rounded-full border border-accent-gold bg-paper-ivory flex items-center justify-center text-accent-gold font-serif text-lg">✓</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-y-3 gap-x-4 py-5 text-xs">
+              <div>
+                <span class="font-mono text-[10px] uppercase text-ink-muted block">Guest</span>
+                <span class="font-medium text-ink-espresso text-sm">${name}</span>
+              </div>
+              <div>
+                <span class="font-mono text-[10px] uppercase text-ink-muted block">Phone</span>
+                <span class="font-mono text-ink-espresso">${phone}</span>
+              </div>
+              <div class="col-span-2">
+                <span class="font-mono text-[10px] uppercase text-ink-muted block">Reserved Service</span>
+                <span class="font-serif text-lg text-ink-espresso">${service}</span>
+              </div>
+              <div>
+                <span class="font-mono text-[10px] uppercase text-ink-muted block">Date &amp; Time</span>
+                <span class="font-mono text-ink-espresso">${formattedDate} • ${time}</span>
+              </div>
+              <div>
+                <span class="font-mono text-[10px] uppercase text-ink-muted block">Artisan</span>
+                <span class="text-ink-espresso">${stylist}</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-dashed border-paper-stone flex flex-col sm:flex-row gap-3">
+              <a
+                href="https://wa.me/918459559890?text=${waMessage}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex-1 text-center bg-ink-espresso text-paper-ivory hover:bg-accent-gold transition-colors py-3 rounded-sm font-mono text-[11px] uppercase tracking-[0.16em]"
+              >
+                Send via WhatsApp ↗
+              </a>
+              <button
+                type="button"
+                onclick="resetBookingForm('${prefix}')"
+                class="px-4 py-3 border border-paper-stone bg-paper-ivory hover:border-ink-espresso text-ink-espresso rounded-sm font-mono text-[11px] uppercase tracking-[0.16em] cursor-pointer"
+              >
+                Book Another
+              </button>
+            </div>
+          </div>
+        `;
+
+        form.classList.add('hidden');
+        ticketView.classList.remove('hidden');
+      });
+    }
+
+    function resetBookingForm(prefix) {
+      const form = document.getElementById(`${prefix}-booking-form`);
+      const ticketView = document.getElementById(`${prefix}-ticket-view`);
+      form.reset();
+      const today = new Date().toISOString().split('T')[0];
+      document.getElementById(`${prefix}-date`).value = today;
+      populateServiceDropdown(`${prefix}-category`, `${prefix}-service`);
+      ticketView.classList.add('hidden');
+      form.classList.remove('hidden');
+    }
+
+    function openBookingModal(category = null, serviceName = null) {
+      const modal = document.getElementById('booking-modal');
+      resetBookingForm('modal');
+
+      if (category) {
+        const catSelect = document.getElementById('modal-category');
+        catSelect.value = category;
+        populateServiceDropdown('modal-category', 'modal-service', serviceName);
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeBookingModal() {
+      const modal = document.getElementById('booking-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    /* -------------------------------------------------------------------
+       5. MOBILE DRAWER, KEYBOARD ESCAPE & SCROLL REVEAL OBSERVER
+    ------------------------------------------------------------------- */
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+
+    function closeMobileMenu() {
+      mobileDrawer.classList.add('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileDrawer.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Close modals on Escape key or backdrop click
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeBookingModal();
+        closeLightbox();
+        closeMobileMenu();
+      }
+    });
+
+    document.getElementById('booking-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'booking-modal') closeBookingModal();
+    });
+    document.getElementById('lightbox-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'lightbox-modal') closeLightbox();
+    });
+
+    // IntersectionObserver for Smooth Scroll Reveals
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // Initialize App on Load
+    document.addEventListener('DOMContentLoaded', () => {
+      renderServiceLedger('all');
+      renderLookbook('all');
+      setupBookingForm('inline');
+      setupBookingForm('modal');
+    });
+  </script>
+</body>
+</html>
